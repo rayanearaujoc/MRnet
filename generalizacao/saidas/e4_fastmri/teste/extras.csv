@@ -1,0 +1,29 @@
+modelo,tarefa,subgrupo,n_positivos,auc
+mrnet_bruta,anormal,CORPD_FBK,72,0.7517
+mrnet_bruta,LCA,CORPD_FBK,7,0.903
+mrnet_bruta,menisco,CORPD_FBK,49,0.7849
+mrnet_bruta,anormal,CORPDFS_FBK,82,0.6463
+mrnet_bruta,LCA,CORPDFS_FBK,10,0.7563
+mrnet_bruta,menisco,CORPDFS_FBK,53,0.6483
+mrnet_bruta,LCA,LCA incluindo grau baixo,43,0.6763
+mrnet_uniformizada,anormal,CORPD_FBK,72,0.7188
+mrnet_uniformizada,LCA,CORPD_FBK,7,0.8624
+mrnet_uniformizada,menisco,CORPD_FBK,49,0.7959
+mrnet_uniformizada,anormal,CORPDFS_FBK,82,0.6098
+mrnet_uniformizada,LCA,CORPDFS_FBK,10,0.7449
+mrnet_uniformizada,menisco,CORPDFS_FBK,53,0.6038
+mrnet_uniformizada,LCA,LCA incluindo grau baixo,43,0.6329
+proprio,anormal,CORPD_FBK,72,0.6823
+proprio,LCA,CORPD_FBK,7,0.8571
+proprio,menisco,CORPD_FBK,49,0.7849
+proprio,anormal,CORPDFS_FBK,82,0.6934
+proprio,LCA,CORPDFS_FBK,10,0.9253
+proprio,menisco,CORPDFS_FBK,53,0.7642
+proprio,LCA,LCA incluindo grau baixo,43,0.6986
+proprio_congelada,anormal,CORPD_FBK,72,0.6979
+proprio_congelada,LCA,CORPD_FBK,7,0.8377
+proprio_congelada,menisco,CORPD_FBK,49,0.7834
+proprio_congelada,anormal,CORPDFS_FBK,82,0.676
+proprio_congelada,LCA,CORPDFS_FBK,10,0.9329
+proprio_congelada,menisco,CORPDFS_FBK,53,0.7238
+proprio_congelada,LCA,LCA incluindo grau baixo,43,0.6237

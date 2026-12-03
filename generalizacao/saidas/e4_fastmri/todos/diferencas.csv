@@ -1,0 +1,5 @@
+comparacao,significado,tarefa,dif_auc,ic_inf,ic_sup,p_bootstrap
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,anormal,-0.0181,-0.0339,-0.0029,0.017
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,LCA,-0.0246,-0.0621,0.0126,0.189
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,menisco,0.0012,-0.0128,0.0153,0.831
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,média,-0.0138,-0.0287,0.0008,0.062

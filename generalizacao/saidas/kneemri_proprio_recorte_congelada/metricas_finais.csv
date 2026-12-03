@@ -1,0 +1,5 @@
+conjunto,tarefa,acuracia,f1,auc
+treino,LCA,0.8162,0.4158,0.8646
+treino,média,0.8162,0.4158,0.8646
+ajuste,LCA,0.7664,0.2381,0.7007
+ajuste,média,0.7664,0.2381,0.7007

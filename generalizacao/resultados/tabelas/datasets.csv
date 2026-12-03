@@ -1,0 +1,5 @@
+dataset,origem,aquisicao,volumes,matriz,fatias_min,fatias_mediana,fatias_max,tipo,intensidade_max,intensidade_p99_mediana,LCA_ruptura_%,anormal_%,menisco_%
+MRNet (sagital),"Stanford, EUA","sagital T2, GE 1,5/3 T",1250,256x256,17,30.0,51,uint8,255.0,255.0,21.0,,
+KneeMRI,"Rijeka, Croácia","sagital PD com supressão de gordura, Siemens 1,5 T",917,variável,21,31.0,45,uint16,4095.0,995.0,24.8,,
+MRNet (coronal),"Stanford, EUA","coronal T1, GE 1,5/3 T",1250,256x256,17,30.0,58,uint8,,,21.0,80.6,35.9
+fastMRI+ (coronal),"NYU Langone, EUA","coronal PD e PD com supressão de gordura, Siemens 1,5/3 T",1172,320x320,28,35.0,50,float16 (de float32),,,8.6,82.7,56.6

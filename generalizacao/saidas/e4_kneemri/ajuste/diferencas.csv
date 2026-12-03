@@ -1,0 +1,6 @@
+comparacao,significado,tarefa,dif_auc,ic_inf,ic_sup,p_bootstrap
+proprio - mrnet_bruta,H1: treinar no próprio hospital x levar o MRNet como está,LCA,0.1422,0.0233,0.2615,0.02
+mrnet_recortada - mrnet_bruta,H2: efeito de bruta -> recortada,LCA,0.018,-0.062,0.0984,0.674
+mrnet_uniformizada - mrnet_recortada,H2: efeito de recortada -> uniformizada,LCA,0.044,-0.0166,0.1074,0.156
+mrnet_uniformizada - mrnet_bruta,H2: efeito total da uniformização,LCA,0.062,-0.0102,0.1402,0.095
+proprio - mrnet_uniformizada,distância que a uniformização não fecha,LCA,0.0802,-0.0218,0.1816,0.129

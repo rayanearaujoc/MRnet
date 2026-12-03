@@ -1,0 +1,9 @@
+modelo,tarefa,subgrupo,n_positivos,auc
+mrnet_bruta,LCA,saudável x parcial,26,0.5683
+mrnet_bruta,LCA,saudável x completa,8,0.5267
+mrnet_recortada,LCA,saudável x parcial,26,0.5713
+mrnet_recortada,LCA,saudável x completa,8,0.5934
+mrnet_uniformizada,LCA,saudável x parcial,26,0.6146
+mrnet_uniformizada,LCA,saudável x completa,8,0.6396
+proprio,LCA,saudável x parcial,26,0.6699
+proprio,LCA,saudável x completa,8,0.801

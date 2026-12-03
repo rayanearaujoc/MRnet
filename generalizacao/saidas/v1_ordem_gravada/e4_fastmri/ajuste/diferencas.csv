@@ -1,0 +1,13 @@
+comparacao,significado,tarefa,dif_auc,ic_inf,ic_sup,p_bootstrap
+proprio - mrnet_bruta,H1: treinar no próprio hospital x levar o MRNet como está,anormal,0.0724,-0.0292,0.1794,0.176
+proprio - mrnet_bruta,H1: treinar no próprio hospital x levar o MRNet como está,LCA,0.2561,0.0069,0.5171,0.043
+proprio - mrnet_bruta,H1: treinar no próprio hospital x levar o MRNet como está,menisco,0.1344,0.0306,0.2362,0.011
+proprio - mrnet_bruta,H1: treinar no próprio hospital x levar o MRNet como está,média,0.1543,0.0527,0.2569,0.001
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,anormal,-0.0341,-0.1257,0.0498,0.443
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,LCA,-0.0166,-0.1315,0.1022,0.81
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,menisco,-0.0309,-0.097,0.0304,0.336
+mrnet_uniformizada - mrnet_bruta,H2: efeito de bruta -> uniformizada,média,-0.0272,-0.0913,0.0325,0.39
+proprio - mrnet_uniformizada,distância que a uniformização não fecha,anormal,0.1066,-0.0016,0.2162,0.055
+proprio - mrnet_uniformizada,distância que a uniformização não fecha,LCA,0.2727,0.0588,0.4789,0.014
+proprio - mrnet_uniformizada,distância que a uniformização não fecha,menisco,0.1654,0.0585,0.2701,0.001
+proprio - mrnet_uniformizada,distância que a uniformização não fecha,média,0.1815,0.091,0.2741,0.0

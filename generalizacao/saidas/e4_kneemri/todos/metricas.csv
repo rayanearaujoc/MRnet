@@ -1,0 +1,5 @@
+modelo,tarefa,n,positivos,auc,auc_ic_inf,auc_ic_sup,acuracia,acuracia_ic_inf,acuracia_ic_sup,f1,f1_ic_inf,f1_ic_sup
+"mrnet no próprio MRNet (sagittal, validação oficial)",LCA,120,54,0.8451,0.7685,0.9077,0.7333,0.65,0.8083,0.6364,0.5,0.7423
+mrnet_bruta,LCA,917,227,0.6113,0.5685,0.6557,0.7514,0.723,0.7786,0.2245,0.1655,0.2892
+mrnet_recortada,LCA,917,227,0.6279,0.5869,0.672,0.7012,0.6718,0.7317,0.3657,0.3052,0.4233
+mrnet_uniformizada,LCA,917,227,0.6363,0.5944,0.6818,0.7328,0.7045,0.7623,0.3603,0.3009,0.4227

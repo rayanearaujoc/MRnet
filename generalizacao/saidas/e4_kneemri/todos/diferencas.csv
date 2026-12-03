@@ -1,0 +1,4 @@
+comparacao,significado,tarefa,dif_auc,ic_inf,ic_sup,p_bootstrap
+mrnet_recortada - mrnet_bruta,H2: efeito de bruta -> recortada,LCA,0.0166,-0.0112,0.0426,0.227
+mrnet_uniformizada - mrnet_recortada,H2: efeito de recortada -> uniformizada,LCA,0.0084,-0.0114,0.0292,0.415
+mrnet_uniformizada - mrnet_bruta,H2: efeito total da uniformização,LCA,0.025,-0.0024,0.0526,0.073

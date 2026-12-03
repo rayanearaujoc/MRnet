@@ -1,0 +1,33 @@
+modelo,tarefa,subgrupo,n_positivos,auc
+mrnet_bruta,anormal,CORPD_FBK,449,0.636
+mrnet_bruta,LCA,CORPD_FBK,43,0.4882
+mrnet_bruta,menisco,CORPD_FBK,315,0.5928
+mrnet_bruta,anormal,CORPDFS_FBK,520,0.6218
+mrnet_bruta,LCA,CORPDFS_FBK,58,0.5073
+mrnet_bruta,menisco,CORPDFS_FBK,348,0.5614
+mrnet_bruta,LCA,LCA incluindo grau baixo,254,0.4844
+mrnet_bruta,anormal,subconjunto treino,671,0.6684
+mrnet_bruta,LCA,subconjunto treino,70,0.4357
+mrnet_bruta,menisco,subconjunto treino,460,0.5923
+mrnet_bruta,anormal,subconjunto ajuste,144,0.6658
+mrnet_bruta,LCA,subconjunto ajuste,14,0.5755
+mrnet_bruta,menisco,subconjunto ajuste,101,0.5577
+mrnet_bruta,anormal,subconjunto teste,154,0.5728
+mrnet_bruta,LCA,subconjunto teste,17,0.6068
+mrnet_bruta,menisco,subconjunto teste,102,0.5311
+mrnet_uniformizada,anormal,CORPD_FBK,449,0.6414
+mrnet_uniformizada,LCA,CORPD_FBK,43,0.522
+mrnet_uniformizada,menisco,CORPD_FBK,315,0.5951
+mrnet_uniformizada,anormal,CORPDFS_FBK,520,0.6335
+mrnet_uniformizada,LCA,CORPDFS_FBK,58,0.4592
+mrnet_uniformizada,menisco,CORPDFS_FBK,348,0.5632
+mrnet_uniformizada,LCA,LCA incluindo grau baixo,254,0.4802
+mrnet_uniformizada,anormal,subconjunto treino,671,0.6512
+mrnet_uniformizada,LCA,subconjunto treino,70,0.4302
+mrnet_uniformizada,menisco,subconjunto treino,460,0.5892
+mrnet_uniformizada,anormal,subconjunto ajuste,144,0.6317
+mrnet_uniformizada,LCA,subconjunto ajuste,14,0.5588
+mrnet_uniformizada,menisco,subconjunto ajuste,101,0.5267
+mrnet_uniformizada,anormal,subconjunto teste,154,0.5008
+mrnet_uniformizada,LCA,subconjunto teste,17,0.5371
+mrnet_uniformizada,menisco,subconjunto teste,102,0.5368

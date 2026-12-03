@@ -1,0 +1,2 @@
+escolhido: fastmri_proprio
+AUC média no ajuste: fastmri_proprio 0.784, fastmri_proprio_congelada 0.767

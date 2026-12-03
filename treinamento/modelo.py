@@ -17,6 +17,7 @@ from torchvision.models import ResNet50_Weights, resnet50
 class ResNetLSTM(nn.Module):
     def __init__(self, n_tarefas=3, oculto=256, ajustar_layer4=True, dropout=0.3, pretreinada=True):
         super().__init__()
+        self.n_tarefas = n_tarefas
         resnet = resnet50(weights=ResNet50_Weights.IMAGENET1K_V2 if pretreinada else None)
         self.congelada = nn.Sequential(resnet.conv1, resnet.bn1, resnet.relu, resnet.maxpool,
                                        resnet.layer1, resnet.layer2, resnet.layer3)
@@ -60,8 +61,9 @@ class ResNetLSTM(nn.Module):
     def carregar(cls, caminho, dispositivo="cpu"):
         """Carrega um melhor_modelo.pt salvo pelo treinar.py, pronto para prever (sem treinar de novo)."""
         ckpt = torch.load(caminho, map_location=dispositivo, weights_only=True)
-        modelo = cls(oculto=ckpt["oculto"], ajustar_layer4=ckpt["ajustar_layer4"],
-                     dropout=ckpt["dropout"], pretreinada=False)  # os pesos vêm todos do arquivo
+        modelo = cls(n_tarefas=ckpt.get("n_tarefas", 3), oculto=ckpt["oculto"],
+                     ajustar_layer4=ckpt["ajustar_layer4"], dropout=ckpt["dropout"],
+                     pretreinada=False)  # os pesos vêm todos do arquivo
         modelo.load_state_dict(ckpt["modelo"])
         return modelo.to(dispositivo).eval()
 

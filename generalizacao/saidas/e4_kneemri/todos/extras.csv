@@ -1,0 +1,16 @@
+modelo,tarefa,subgrupo,n_positivos,auc
+mrnet_bruta,LCA,saudável x parcial,172,0.6054
+mrnet_bruta,LCA,saudável x completa,55,0.6299
+mrnet_bruta,LCA,subconjunto treino,159,0.5953
+mrnet_bruta,LCA,subconjunto ajuste,34,0.5585
+mrnet_bruta,LCA,subconjunto teste,34,0.7486
+mrnet_recortada,LCA,saudável x parcial,172,0.6076
+mrnet_recortada,LCA,saudável x completa,55,0.6914
+mrnet_recortada,LCA,subconjunto treino,159,0.6092
+mrnet_recortada,LCA,subconjunto ajuste,34,0.5765
+mrnet_recortada,LCA,subconjunto teste,34,0.7564
+mrnet_uniformizada,LCA,saudável x parcial,172,0.6161
+mrnet_uniformizada,LCA,saudável x completa,55,0.6995
+mrnet_uniformizada,LCA,subconjunto treino,159,0.6083
+mrnet_uniformizada,LCA,subconjunto ajuste,34,0.6205
+mrnet_uniformizada,LCA,subconjunto teste,34,0.768
