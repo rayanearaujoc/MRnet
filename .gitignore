@@ -25,3 +25,8 @@ __pycache__/
 .venv/
 venv/
 .vscode/
+
+# Figuras com imagens do KneeMRI e do fastMRI: não publicar (termos de uso dos datasets)
+generalizacao/resultados/**/*_exemplos.png
+generalizacao/resultados/**/*_orientacao.png
+generalizacao/resultados/**/*_versoes.png
